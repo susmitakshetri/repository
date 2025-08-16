@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>javascript object </h1>
+    <h2>The object.values() method</h2>
+    <p>Object.value() returns an array of values from an object: </p>
+    <P id="demo"></P>
+    <p id="Change"></p>
+
+<script>
+    //create an object 
+    const person = {
+        name: "krish chhetri",
+        age: 15,
+        city: "Phalewas"
+
+
+    };
+    //create an array 
+    const myArray = Object.values(person);
+
+   //display the array
+   document.getElementById("demo").innerHTML = myArray;
+   document.getElementById("Change").innerHTML = JSON.stringify(person);
+
+
+</script>
+    
+</body>
+</html>
